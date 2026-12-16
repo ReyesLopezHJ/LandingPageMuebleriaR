@@ -1,0 +1,87 @@
+---
+import { ArrowUpRight, MapPin, Smartphone, Truck } from '@lucide/astro';
+import { site } from '../lib/site';
+---
+
+<section id="inicio" class="relative isolate flex min-h-[calc(100svh-5rem)] items-center overflow-hidden">
+  <video
+    class="absolute inset-0 h-full w-full object-cover"
+    muted
+    loop
+    playsinline
+    preload="metadata"
+    poster="/images/hero.svg"
+    aria-hidden="true"
+    data-hero-video
+  >
+    <source src="/media/hero.mp4" type="video/mp4" />
+  </video>
+
+  <div
+    class="absolute inset-0 bg-gradient-to-r from-cream-50/95 via-cream-50/70 to-cream-50/55 lg:from-cream-50/90 lg:via-cream-50/55 lg:to-cream-50/20"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div class="relative w-full px-5 pt-16 pb-28 sm:px-10 sm:pb-32 lg:px-24 lg:pt-24 lg:pb-48">
+    <div class="max-w-3xl">
+      <p
+        class="inline-flex items-center gap-2 rounded-full border border-forest-900/10 bg-cream-50/70 px-3.5 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-forest-800 backdrop-blur"
+      >
+        <span class="size-1.5 rounded-full bg-clay-500" aria-hidden="true"></span>
+        Bienvenido a {site.name}
+      </p>
+
+      <h1 class="mt-6 text-balance text-5xl leading-[0.95] text-forest-900 sm:text-6xl lg:text-7xl">
+        Qué bueno verte <em class="italic text-clay-600">por aquí.</em>
+      </h1>
+
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-forest-800/80">
+        Diseñamos y fabricamos muebles en {site.location.city}. Esta es la puerta de entrada a
+        nuestra tienda: aquí te damos la bienvenida y te presentamos la app con la que puedes probar
+        cada pieza en tu casa antes de comprarla.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-3">
+        <a
+          href={site.storeUrl}
+          class="inline-flex items-center justify-center gap-2 rounded-full bg-forest-800 px-6 py-4 text-sm font-semibold text-cream-50 transition duration-300 hover:-translate-y-0.5 hover:bg-forest-900 hover:shadow-card"
+        >
+          Visitar la tienda
+          <ArrowUpRight size={17} aria-hidden="true" />
+        </a>
+        <a
+          href="#app"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-forest-900/20 bg-cream-50/60 px-6 py-4 text-sm font-semibold text-forest-900 backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:border-forest-900/35 hover:bg-cream-50"
+        >
+          <Smartphone size={17} aria-hidden="true" />
+          Conocer la app
+        </a>
+      </div>
+
+      <p class="mt-10 font-display text-lg italic text-clay-700">
+        Con cariño, el equipo de {site.name}.
+      </p>
+
+      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold uppercase tracking-[0.14em] text-forest-800/70">
+        <li class="inline-flex items-center gap-1.5">
+          <MapPin size={14} class="text-clay-600" aria-hidden="true" />
+          {site.location.city}, {site.location.country}
+        </li>
+        <li class="inline-flex items-center gap-1.5">
+          <Truck size={14} class="text-clay-600" aria-hidden="true" />
+          Envíos a todo Ecuador
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  const video = document.querySelector('[data-hero-video]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (video instanceof HTMLVideoElement && !reduceMotion) {
+    void video.play().catch(() => {});
+  }
+</script>

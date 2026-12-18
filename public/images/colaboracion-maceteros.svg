@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="title">
+  <title id="title">Masetero de madera con planta, colaboración entre Mueblería Reyes y Vivero Campoverde</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf9f4"/>
+      <stop offset="1" stop-color="#e9e0d2"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef0e8"/>
+      <stop offset="1" stop-color="#dfe3d7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffaf0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fffaf0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M220 490V250a180 180 0 0 1 360 0v240Z" fill="url(#arch)"/>
+  <circle cx="400" cy="260" r="190" fill="url(#glow)"/>
+  <rect y="480" width="800" height="120" fill="#e2d7c6" opacity="0.55"/>
+  <path d="M0 480h800" stroke="#d3c4ae" stroke-width="3"/>
+
+  <ellipse cx="400" cy="552" rx="270" ry="28" fill="#2d322a" opacity="0.16" filter="url(#soft)"/>
+
+  <g>
+    <path d="M330 500v56M470 500v56" stroke="#6d402b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M292 356h216l-24 144H316Z" fill="#8a5236"/>
+    <path d="M292 356h216l-6 34H298Z" fill="#6d402b" opacity="0.45"/>
+    <rect x="280" y="338" width="240" height="30" rx="15" fill="#a96a47"/>
+    <rect x="316" y="500" width="166" height="12" rx="6" fill="#6d402b" opacity="0.6"/>
+  </g>
+
+  <g fill="none" stroke="#535c4b" stroke-width="7" stroke-linecap="round">
+    <path d="M400 340c-2-70-26-120-62-150"/>
+    <path d="M400 340c6-64 30-108 66-132"/>
+    <path d="M400 340c-2-48 4-90 18-120"/>
+  </g>
+
+  <g>
+    <ellipse cx="330" cy="178" rx="52" ry="26" fill="#535c4b" transform="rotate(-38 330 178)"/>
+    <ellipse cx="286" cy="228" rx="44" ry="22" fill="#69725f" transform="rotate(-52 286 228)"/>
+    <ellipse cx="470" cy="198" rx="54" ry="27" fill="#40473b" transform="rotate(32 470 198)"/>
+    <ellipse cx="508" cy="250" rx="42" ry="21" fill="#69725f" transform="rotate(48 508 250)"/>
+    <ellipse cx="420" cy="170" rx="46" ry="23" fill="#69725f" transform="rotate(-8 420 170)"/>
+    <ellipse cx="418" cy="242" rx="40" ry="20" fill="#818a76" transform="rotate(-18 418 242)"/>
+    <ellipse cx="362" cy="262" rx="38" ry="19" fill="#818a76" transform="rotate(-46 362 262)"/>
+    <ellipse cx="462" cy="296" rx="36" ry="18" fill="#535c4b" transform="rotate(36 462 296)"/>
+  </g>
+
+  <g>
+    <ellipse cx="636" cy="548" rx="90" ry="16" fill="#2d322a" opacity="0.14" filter="url(#soft)"/>
+    <path d="M596 462h80l-9 78h-62Z" fill="#d7a98c"/>
+    <rect x="590" y="452" width="92" height="18" rx="9" fill="#c08a68"/>
+    <path d="M636 452c-4-34-18-58-40-72" stroke="#535c4b" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M636 452c6-30 22-50 44-60" stroke="#69725f" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="590" cy="374" rx="24" ry="12" fill="#69725f" transform="rotate(-40 590 374)"/>
+    <ellipse cx="684" cy="386" rx="22" ry="11" fill="#818a76" transform="rotate(34 684 386)"/>
+    <ellipse cx="622" cy="404" rx="20" ry="10" fill="#535c4b" transform="rotate(-14 622 404)"/>
+  </g>
+
+  <g>
+    <circle cx="128" cy="120" r="46" fill="#a96a47" opacity="0.18"/>
+    <circle cx="700" cy="120" r="26" fill="#535c4b" opacity="0.2"/>
+    <circle cx="120" cy="420" r="18" fill="#535c4b" opacity="0.25"/>
+  </g>
+</svg>

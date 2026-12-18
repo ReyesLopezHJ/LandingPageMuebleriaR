@@ -30,6 +30,10 @@ export const site = {
     ios: 'https://apps.apple.com/',
     android: 'https://play.google.com/store',
   },
+  partner: {
+    name: 'Vivero Campoverde',
+    url: 'https://viverocampoverde.netlify.app/',
+  },
 } as const;
 
 export const telHref = `tel:${site.phone.replace(/[^\d+]/g, '')}`;

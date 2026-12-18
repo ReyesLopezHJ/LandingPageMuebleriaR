@@ -1,0 +1,65 @@
+---
+import { ArrowUpRight } from '@lucide/astro';
+import { site } from '../lib/site';
+
+const highlights = ['Maseteros de madera', 'Plantas seleccionadas', 'Armado a mano'];
+---
+
+<section id="colaboracion" class="pt-7 pb-14 sm:pt-10 sm:pb-20 lg:pt-12 lg:pb-24">
+  <div class="container-page">
+    <div
+      class="relative overflow-hidden rounded-[2.5rem] border border-forest-900/10 bg-forest-500/10 px-6 py-10 sm:px-10 sm:py-14 lg:px-14"
+    >
+      <div
+        class="pointer-events-none absolute -right-20 -top-20 size-64 rounded-full bg-clay-300/20 blur-3xl"
+        aria-hidden="true"
+      >
+      </div>
+
+      <div class="relative grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-16">
+        <div class="order-2 lg:order-1">
+          <img
+            src="/images/colaboracion-maceteros.svg"
+            alt="Masetero de madera con planta, pieza de la colaboración entre Mueblería Reyes y Vivero Campoverde"
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+            class="aspect-[4/3] w-full rounded-[1.75rem] object-cover ring-1 ring-forest-900/10"
+          />
+        </div>
+
+        <div class="order-1 lg:order-2">
+          <p class="eyebrow">Colaboración</p>
+          <h2 class="mt-3 text-balance text-3xl leading-tight text-forest-900 sm:text-4xl">
+            Madera y verde, en la misma pieza.
+          </h2>
+          <p class="mt-4 max-w-lg leading-relaxed text-muted">
+            En {site.name} fabricamos los maseteros de madera y {site.partner.name} elige y cuida
+            cada planta. Juntos creamos piezas de decoración listas para dar vida a tu casa.
+          </p>
+
+          <ul class="mt-6 flex flex-wrap gap-2">
+            {
+              highlights.map((highlight) => (
+                <li class="rounded-full border border-forest-900/15 bg-cream-50/60 px-3.5 py-1.5 text-[0.7rem] font-semibold uppercase tracking-wider text-forest-800">
+                  {highlight}
+                </li>
+              ))
+            }
+          </ul>
+
+          <a
+            href={site.partner.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-8 inline-flex items-center gap-2 rounded-full bg-forest-800 px-5 py-3.5 text-sm font-semibold text-cream-50 transition hover:bg-forest-900"
+          >
+            Conoce {site.partner.name}
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -14,7 +14,7 @@ Landing de presentación de Mueblería Reyes (Guayaquil, Ecuador): da la bienven
 
 ```
 src/
-  components/   Navbar, Hero (carta), AppPromo (app + visor 3D), Footer
+  components/   Navbar, Hero (carta), AppPromo (app + visor 3D), Collaboration, Footer
   layouts/      BaseLayout: head, SEO, fuentes y View Transitions
   lib/          site.ts: marca, contacto, locale, moneda y enlaces
   pages/        index.astro
@@ -58,8 +58,8 @@ El adaptador oficial de Cloudflare genera la salida del Worker en `.cloudflare/o
 
 ## Contenido por personalizar
 
-- Datos del negocio, URL de la tienda y enlaces de la app en `src/lib/site.ts`.
-- Textos de la carta en `src/components/Hero.astro` y de la app en `src/components/AppPromo.astro`.
+- Datos del negocio, URL de la tienda, enlaces de la app y del vivero en `src/lib/site.ts`.
+- Textos de la carta en `src/components/Hero.astro`, de la app en `src/components/AppPromo.astro` y de la colaboración en `src/components/Collaboration.astro`.
 - Modelo `.glb` en Cloudflare R2 y su URL en `PUBLIC_MODEL_GLB_URL`.
 - Video de fondo en `public/media/hero.mp4`; logo original en `public/images/logo-reyes.png`.
 - Dominio real en `site` de `astro.config.mjs`.

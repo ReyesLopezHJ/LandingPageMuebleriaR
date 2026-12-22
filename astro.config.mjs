@@ -1,11 +1,9 @@
-import cloudflare from '@astrojs/cloudflare';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://muebleriar.com.ec',
-  output: 'server',
-  adapter: cloudflare(),
+  site: 'https://reyeslopezhj.github.io',
+  base: '/LandingPageMuebleriaR',
   vite: {
     plugins: [tailwindcss()],
   },

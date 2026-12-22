@@ -1,6 +1,6 @@
 ---
 import { ArrowUpRight } from '@lucide/astro';
-import { site } from '../lib/site';
+import { assetPath, site } from '../lib/site';
 
 const highlights = ['Maseteros de madera', 'Plantas seleccionadas', 'Armado a mano'];
 ---
@@ -19,7 +19,7 @@ const highlights = ['Maseteros de madera', 'Plantas seleccionadas', 'Armado a ma
       <div class="relative grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-16">
         <div class="order-2 lg:order-1">
           <img
-            src="/images/colaboracion-maceteros.svg"
+            src={assetPath('/images/colaboracion-maceteros.svg')}
             alt="Masetero de madera con planta, pieza de la colaboración entre Mueblería Reyes y Vivero Campoverde"
             width="800"
             height="600"

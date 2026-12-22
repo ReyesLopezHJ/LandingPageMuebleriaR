@@ -1,6 +1,6 @@
 ---
 import { ArrowUpRight, MapPin, Smartphone, Truck } from '@lucide/astro';
-import { site } from '../lib/site';
+import { assetPath, site } from '../lib/site';
 ---
 
 <section id="inicio" class="relative isolate flex min-h-[calc(100svh-5rem)] items-center overflow-hidden">
@@ -10,11 +10,11 @@ import { site } from '../lib/site';
     loop
     playsinline
     preload="metadata"
-    poster="/images/hero.svg"
+    poster={assetPath('/images/hero.svg')}
     aria-hidden="true"
     data-hero-video
   >
-    <source src="/media/hero.mp4" type="video/mp4" />
+    <source src={assetPath('/media/hero.mp4')} type="video/mp4" />
   </video>
 
   <div

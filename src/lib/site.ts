@@ -42,3 +42,11 @@ export const mailHref = `mailto:${site.email}`;
 export function whatsappUrl(message = 'Hola, me interesa un mueble de Mueblería Reyes.'): string {
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
 }
+
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+/** Prefixes a public asset path with Astro's configured base URL. */
+export function assetPath(path: string): string {
+  const normalized = path.startsWith('/') ? path : `/${path}`;
+  return `${baseUrl}${normalized}`;
+}

@@ -1,6 +1,6 @@
 ---
 import { ArrowUpRight, Clock, Mail, MapPin, Phone, Truck } from '@lucide/astro';
-import { mailHref, site, telHref, whatsappUrl } from '../lib/site';
+import { assetPath, mailHref, site, telHref, whatsappUrl } from '../lib/site';
 
 const year = new Date().getFullYear();
 const { location } = site;
@@ -12,7 +12,7 @@ const { location } = site;
       <a href="#inicio" class="inline-flex items-center gap-3">
         <span class="grid size-10 place-items-center overflow-hidden rounded-2xl bg-white ring-1 ring-forest-900/10">
           <img
-            src="/images/logo-reyes.png"
+            src={assetPath('/images/logo-reyes.png')}
             alt=""
             width="375"
             height="360"

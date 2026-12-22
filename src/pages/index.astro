@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import Hero from '../components/Hero.astro';
 import Navbar from '../components/Navbar.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { site } from '../lib/site';
+import { assetPath, site } from '../lib/site';
 
 const { location } = site;
 const siteUrl = Astro.site ?? Astro.url.origin;
@@ -23,7 +23,7 @@ const jsonLd = {
   priceRange: '$$',
   currenciesAccepted: site.currency,
   areaServed: { '@type': 'Country', name: location.country },
-  image: new URL('/images/og-cover.svg', siteUrl).toString(),
+  image: new URL(assetPath('/images/og-cover.svg'), siteUrl).toString(),
   address: {
     '@type': 'PostalAddress',
     addressLocality: location.city,

@@ -1,6 +1,6 @@
 ---
 import { ArrowUpRight } from '@lucide/astro';
-import { site } from '../lib/site';
+import { assetPath, site } from '../lib/site';
 ---
 
 <header class="sticky top-0 z-40 border-b border-forest-900/10 bg-cream-50/85 backdrop-blur-xl">
@@ -10,7 +10,7 @@ import { site } from '../lib/site';
         class="grid size-10 place-items-center overflow-hidden rounded-2xl bg-white ring-1 ring-forest-900/10 transition-transform duration-300 group-hover:-rotate-6"
       >
         <img
-          src="/images/logo-reyes.png"
+          src={assetPath('/images/logo-reyes.png')}
           alt=""
           width="375"
           height="360"

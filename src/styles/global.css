@@ -38,6 +38,7 @@
   }
 
   body {
+    overflow-x: hidden;
     background-color: var(--color-cream-50);
     color: var(--color-ink);
     font-family: var(--font-sans);

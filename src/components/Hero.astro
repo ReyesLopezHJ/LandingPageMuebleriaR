@@ -3,7 +3,7 @@ import { ArrowUpRight, MapPin, Smartphone, Truck } from '@lucide/astro';
 import { assetPath, site } from '../lib/site';
 ---
 
-<section id="inicio" class="relative isolate flex min-h-[calc(100svh-5rem)] items-center overflow-hidden">
+<section id="inicio" class="relative isolate flex min-h-[calc(100svh-4rem)] items-center overflow-hidden sm:min-h-[calc(100svh-5rem)]">
   <video
     class="absolute inset-0 h-full w-full object-cover"
     muted
@@ -23,7 +23,7 @@ import { assetPath, site } from '../lib/site';
   >
   </div>
 
-  <div class="relative w-full px-5 pt-16 pb-28 sm:px-10 sm:pb-32 lg:px-24 lg:pt-24 lg:pb-48">
+  <div class="relative w-full px-5 py-12 sm:px-10 sm:pt-16 sm:pb-32 lg:px-24 lg:pt-24 lg:pb-48">
     <div class="max-w-3xl">
       <p
         class="inline-flex items-center gap-2 rounded-full border border-forest-900/10 bg-cream-50/70 px-3.5 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-forest-800 backdrop-blur"
@@ -32,27 +32,27 @@ import { assetPath, site } from '../lib/site';
         Bienvenido a {site.name}
       </p>
 
-      <h1 class="mt-6 text-balance text-5xl leading-[0.95] text-forest-900 sm:text-6xl lg:text-7xl">
+      <h1 class="mt-5 text-balance text-4xl leading-[1.02] text-forest-900 sm:mt-6 sm:text-6xl sm:leading-[0.95] lg:text-7xl">
         Qué bueno verte <em class="italic text-clay-600">por aquí.</em>
       </h1>
 
-      <p class="mt-6 max-w-xl text-lg leading-relaxed text-forest-800/80">
+      <p class="mt-5 max-w-xl text-base leading-relaxed text-forest-800/80 sm:mt-6 sm:text-lg">
         Diseñamos y fabricamos muebles en {site.location.city}. Esta es la puerta de entrada a
         nuestra tienda: aquí te damos la bienvenida y te presentamos la app con la que puedes probar
         cada pieza en tu casa antes de comprarla.
       </p>
 
-      <div class="mt-9 flex flex-wrap items-center gap-3">
+      <div class="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center">
         <a
           href={site.storeUrl}
-          class="inline-flex items-center justify-center gap-2 rounded-full bg-forest-800 px-6 py-4 text-sm font-semibold text-cream-50 transition duration-300 hover:-translate-y-0.5 hover:bg-forest-900 hover:shadow-card"
+          class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-forest-800 px-6 py-4 text-sm font-semibold text-cream-50 transition duration-300 hover:-translate-y-0.5 hover:bg-forest-900 hover:shadow-card sm:w-auto"
         >
           Visitar la tienda
           <ArrowUpRight size={17} aria-hidden="true" />
         </a>
         <a
           href="#app"
-          class="inline-flex items-center justify-center gap-2 rounded-full border border-forest-900/20 bg-cream-50/60 px-6 py-4 text-sm font-semibold text-forest-900 backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:border-forest-900/35 hover:bg-cream-50"
+          class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-forest-900/20 bg-cream-50/60 px-6 py-4 text-sm font-semibold text-forest-900 backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:border-forest-900/35 hover:bg-cream-50 sm:w-auto"
         >
           <Smartphone size={17} aria-hidden="true" />
           Conocer la app

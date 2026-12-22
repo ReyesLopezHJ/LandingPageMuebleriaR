@@ -15,10 +15,10 @@ const benefits = [
 ];
 ---
 
-<section id="app" class="relative z-10 pt-14 pb-7 sm:pt-20 sm:pb-10 lg:pt-24 lg:pb-12">
+<section id="app" class="relative z-10 pt-10 pb-6 sm:pt-20 sm:pb-10 lg:pt-24 lg:pb-12">
   <div class="container-page">
     <div
-      class="relative overflow-hidden rounded-[2.5rem] border border-forest-900/10 bg-cream-100 px-6 py-10 shadow-soft sm:px-10 sm:py-14 lg:px-14"
+      class="relative overflow-hidden rounded-[2rem] border border-forest-900/10 bg-cream-100 px-5 py-8 shadow-soft sm:rounded-[2.5rem] sm:px-10 sm:py-14 lg:px-14"
     >
       <div
         class="pointer-events-none absolute -right-24 -top-24 size-72 rounded-full bg-clay-300/20 blur-3xl"
@@ -31,10 +31,10 @@ const benefits = [
       >
       </div>
 
-      <div class="relative grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
+      <div class="relative grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
         <div>
           <p class="eyebrow">La app de {site.name}</p>
-          <h2 class="mt-3 text-balance text-4xl leading-tight text-forest-900 sm:text-5xl">
+          <h2 class="mt-3 text-balance text-3xl leading-tight text-forest-900 sm:text-5xl">
             El catálogo, ahora en tu bolsillo.
           </h2>
           <p class="mt-5 max-w-lg leading-relaxed text-muted">
@@ -57,7 +57,7 @@ const benefits = [
           </ul>
 
           <div
-            class="mt-10 flex flex-col gap-5 rounded-3xl border border-forest-900/10 bg-cream-50 p-5 sm:flex-row sm:items-center"
+            class="mt-8 flex flex-col items-center gap-4 rounded-3xl border border-forest-900/10 bg-cream-50 p-5 text-center sm:mt-10 sm:flex-row sm:items-center sm:gap-5 sm:text-left"
           >
             <div
               class="grid size-24 shrink-0 place-items-center rounded-2xl bg-cream-200 text-clay-700"
@@ -67,10 +67,10 @@ const benefits = [
               <QrCode size={56} stroke-width={1.1} aria-hidden="true" />
             </div>
 
-            <div>
+            <div class="w-full sm:w-auto">
               <p class="text-sm font-semibold text-forest-900">Escanea y descárgala</p>
               <p class="mt-1 text-xs text-muted">Disponible para iOS y Android.</p>
-              <div class="mt-3 flex flex-wrap gap-2">
+              <div class="mt-3 flex flex-wrap justify-center gap-2 sm:justify-start">
                 <a
                   href={site.app.ios}
                   target="_blank"
@@ -121,7 +121,7 @@ const benefits = [
             </model-viewer>
 
             <div
-              class="pointer-events-none absolute inset-x-4 bottom-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-forest-900/10 bg-cream-50/85 px-4 py-3 text-[0.7rem] text-forest-800 backdrop-blur"
+              class="pointer-events-none absolute inset-x-3 bottom-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-forest-900/10 bg-cream-50/85 px-3 py-2 text-[0.65rem] text-forest-800 backdrop-blur sm:inset-x-4 sm:bottom-4 sm:px-4 sm:py-3 sm:text-[0.7rem]"
             >
               <span class="inline-flex items-center gap-2">
                 <Rotate3d size={14} class="text-clay-600" aria-hidden="true" />
